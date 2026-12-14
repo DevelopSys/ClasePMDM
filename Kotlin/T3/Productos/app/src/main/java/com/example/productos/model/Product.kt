@@ -10,4 +10,5 @@ data class Product (
     val rating: Double? = null,
     val stock: Long? = null,
     val tags: List<String>? = null,
-)
+    val thumbnail: String? = null
+    )
