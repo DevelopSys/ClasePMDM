@@ -1,8 +1,10 @@
 package com.example.productos
 
-import android.R
 import android.os.Bundle
 import android.util.Log
+import android.view.Menu
+import android.view.MenuInflater
+import android.view.MenuItem
 import androidx.activity.enableEdgeToEdge
 import androidx.appcompat.app.AppCompatActivity
 import androidx.core.view.ViewCompat
@@ -41,6 +43,8 @@ class MainActivity : AppCompatActivity() {
     }
 
     private fun initGUI() {
+        setSupportActionBar(binding.toolbar)
+        supportActionBar?.title = "Mi titulo"
         binding.recyclerProductos.adapter = adapterProducts
         binding.recyclerProductos.layoutManager =
             LinearLayoutManager(
@@ -86,5 +90,25 @@ class MainActivity : AppCompatActivity() {
             // Log.v("volley_test", product.description.toString())
             adapterProducts.addProduct(product)
         }
+    }
+
+    override fun onCreateOptionsMenu(menu: Menu?): Boolean {
+
+        menuInflater.inflate(com.example.productos.R.menu.main_menu,menu)
+
+        return true
+    }
+
+    override fun onOptionsItemSelected(item: MenuItem): Boolean {
+
+        when(item.itemId){
+            R.id.menu_exit ->{
+                finish()
+            }
+            R.id.menu_favs ->{}
+            R.id.menu_shop ->{}
+        }
+
+        return true
     }
 }

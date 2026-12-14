@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <item
+        android:id="@+id/menu_favs"
+        android:title="Ver favoritos" />
+
+    <item
+        android:id="@+id/menu_shop"
+        android:title="Ver carrito" />
+
+    <item
+        android:id="@+id/menu_exit"
+        android:title="Salir"
+        android:icon="@android:drawable/ic_lock_power_off"
+        app:showAsAction="ifRoom"/>
+
+</menu>
